@@ -1,0 +1,85 @@
+############################
+# Compilación / Build
+############################
+target/
+build/
+out/
+
+############################
+# Archivos generados
+############################
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+############################
+# Maven
+############################
+.mvn/wrapper/maven-wrapper.jar
+
+############################
+# Gradle
+############################
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+############################
+# IDEs
+############################
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# VS Code
+.vscode/
+
+############################
+# Sistema Operativo
+############################
+.DS_Store
+Thumbs.db
+
+############################
+# Logs
+############################
+logs/
+*.log
+
+############################
+# Archivos temporales
+############################
+*.tmp
+*.swp
+*.bak
+
+############################
+# Variables de entorno
+############################
+.env
+
+############################
+# Spring Boot
+############################
+application-*.properties
+application-*.yml
+
+############################
+# Docker (opcional)
+############################
+docker-compose.override.yml
+
+############################
+# Otros
+############################
+*.pid
+*.seed
+*.pid.lock
